@@ -1,3 +1,5 @@
 Welcome to the heroku wiki!
-
-My first wiki on github ;-)
+Heroku is a modern web internet service for developer, focused on his job which is developed app+data. 
+Heroku is PaaS as Platform as a Service.
+The provider PaaS maintained all services except your app+data in your infrastructure.
+ 
